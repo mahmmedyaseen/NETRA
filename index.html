@@ -6,6 +6,8 @@
     <title>NETRA ROVER MONITERING SYSTEM</title>
     
     <link rel="stylesheet"href="./style.css">
+    
+    <script src="/script.js"></script>
     </head>
 
 <body>
@@ -37,5 +39,34 @@
           <!-- This is for dispatch mission button -->
            <button id="dispatch-open" type="button">Dispatch Mission</button>
     </header>
+
+    <!-- This is main section -->
+
+    <main class="page">
+        <section class="kpi-grid">
+            <article class="kpi-card">
+             <span>ROVERS ONLINE</span>
+             <h1 id="online-count">6/6</h1>
+             <p>Active Rover Units</p>
+            </article>
+            <article class="kpi-card">
+                <span>AVARAGE BATTERY</span>
+                <h1 id="avarage-battery">85%</h1>
+                <p>Fleet Battery Level</p>
+            </article>
+            <article class="kpi-card">
+                <span>OPEN ALERTS</span>
+                <h1 id="alert-count">1</h1>
+                <p>Requies Attention</p>
+            </article>
+            <article class="kpi-card">
+                <span>DISTANCE TODAY</span>
+                <h1 id="distance">14.3Km</h1>
+                <p>Total Simulated Distance</p>
+            </article>
+
+        </section>
+    </main>
+
 </body>
 </html>
